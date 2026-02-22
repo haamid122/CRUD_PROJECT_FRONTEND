@@ -1,0 +1,24 @@
+npm init -y --> to create a package.json file
+
+npm i express cors 
+
+npm i nodemon -D
+
+create index.js
+
+D:\Crud_6pm_Project_React>cd server 
+D:\Crud_6pm_Project_React\server>npm start
+
+D:\Crud_6pm_Project_React>cd client
+D:\Crud_6pm_Project_React\client>npm run dev
+
+HTTP method --> get post put delete
+
+
+
+git init
+git add .
+git commit -m "Initial commit"
+git remote add origin https://github.com/haamid122/CRUD_PROJECT_FRONTEND.git
+git branch -M main
+git push -u origin main
